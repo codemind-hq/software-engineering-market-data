@@ -1,0 +1,81 @@
+snapshot_date,skill,jobs_asking,share_of_jobs_with_skills_pct,share_prev_30d_pct,share_last_30d_pct,change_points,trend
+2026-12-04,AI,57542,50.5,,,,
+2026-12-04,Cloud,53344,46.9,,,,
+2026-12-04,Python,45125,39.6,,,,
+2026-12-04,API,43550,38.3,,,,
+2026-12-04,Automation,39495,34.7,,,,
+2026-12-04,CI/CD,39319,34.5,,,,
+2026-12-04,AWS,31252,27.4,,,,
+2026-12-04,Azure,25205,22.1,,,,
+2026-12-04,Agile,24581,21.6,,,,
+2026-12-04,Java,23690,20.8,,,,
+2026-12-04,DevOps,21864,19.2,,,,
+2026-12-04,Kubernetes,21338,18.7,,,,
+2026-12-04,Git,20891,18.3,,,,
+2026-12-04,SQL,20125,17.7,,,,
+2026-12-04,Machine Learning,18941,16.6,,,,
+2026-12-04,Docker,18665,16.4,,,,
+2026-12-04,Linux,17813,15.6,,,,
+2026-12-04,Agentic AI,17214,15.1,,,,
+2026-12-04,Analytics,16440,14.4,,,,
+2026-12-04,C++,16286,14.3,,,,
+2026-12-04,LLM,15861,13.9,,,,
+2026-12-04,JavaScript,15805,13.9,,,,
+2026-12-04,TypeScript,15332,13.5,,,,
+2026-12-04,Observability,15161,13.3,,,,
+2026-12-04,GCP,14873,13.1,,,,
+2026-12-04,GitHub,14174,12.4,,,,
+2026-12-04,Networking,13574,11.9,,,,
+2026-12-04,Infrastructure as Code,12998,11.4,,,,
+2026-12-04,React,12886,11.3,,,,
+2026-12-04,REST,11625,10.2,,,,
+2026-12-04,Distributed Systems,11592,10.2,,,,
+2026-12-04,C#,10733,9.4,,,,
+2026-12-04,Test Automation,10265,9,,,,
+2026-12-04,Microservices,10134,8.9,,,,
+2026-12-04,Cloud Native,9923,8.7,,,,
+2026-12-04,Data Pipelines,9420,8.3,,,,
+2026-12-04,Bash,9299,8.2,,,,
+2026-12-04,PostgreSQL,9065,8,,,,
+2026-12-04,Cybersecurity,8887,7.8,,,,
+2026-12-04,Generative AI,8190,7.2,,,,
+2026-12-04,.NET,7859,6.9,,,,
+2026-12-04,Authentication,7679,6.7,,,,
+2026-12-04,Data Engineering,7633,6.7,,,,
+2026-12-04,Terraform,7492,6.6,,,,
+2026-12-04,Jira,7475,6.6,,,,
+2026-12-04,Data Science,7418,6.5,,,,
+2026-12-04,Kafka,7351,6.5,,,,
+2026-12-04,GitLab,7140,6.3,,,,
+2026-12-04,Jenkins,7088,6.2,,,,
+2026-12-04,Event Driven Architecture,6930,6.1,,,,
+2026-12-04,Model Evaluation,,,0.9,1.3,0.4,rising
+2026-12-04,scikit-learn,,,0.6,1,0.3,rising
+2026-12-04,Feature Engineering,,,0.7,1.1,0.3,rising
+2026-12-04,Secure Coding,,,1.6,2.2,0.6,rising
+2026-12-04,Embeddings,,,1.7,2.3,0.6,rising
+2026-12-04,NLP,,,1.6,2.1,0.5,rising
+2026-12-04,Postman,,,1.1,1.5,0.4,rising
+2026-12-04,RAG,,,1.5,2,0.5,rising
+2026-12-04,Fine Tuning,,,1.7,2.2,0.5,rising
+2026-12-04,TensorFlow,,,1.4,1.8,0.4,rising
+2026-12-04,Entra ID,,,1.7,2.2,0.5,rising
+2026-12-04,CSS,,,5.2,6.5,1.3,rising
+2026-12-04,Github Copilot,,,2.9,3.6,0.7,rising
+2026-12-04,FastAPI,,,2.1,2.6,0.5,rising
+2026-12-04,Distributed Computing,,,0.8,1,0.2,rising
+2026-12-04,Six Sigma,,,1.2,0.7,-0.5,falling
+2026-12-04,Assembly,,,2.3,1.4,-0.9,falling
+2026-12-04,Oscilloscope,,,1.9,1.2,-0.7,falling
+2026-12-04,PCIe,,,1,0.6,-0.3,falling
+2026-12-04,MATLAB,,,3,1.9,-1,falling
+2026-12-04,Technical Writing,,,1.1,0.8,-0.4,falling
+2026-12-04,FPGA,,,1.4,1,-0.4,falling
+2026-12-04,Iso 9001,,,1,0.7,-0.3,falling
+2026-12-04,Program Management,,,1.4,1,-0.4,falling
+2026-12-04,Simulink,,,1,0.7,-0.3,falling
+2026-12-04,CAD,,,3.1,2.4,-0.7,falling
+2026-12-04,Itar,,,1.4,1.1,-0.3,falling
+2026-12-04,I2c,,,1.1,0.9,-0.2,falling
+2026-12-04,Process Improvement,,,1.9,1.5,-0.4,falling
+2026-12-04,Ethernet,,,2.1,1.7,-0.4,falling
