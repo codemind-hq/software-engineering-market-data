@@ -4,19 +4,19 @@
 
 Aggregated statistics on the software engineering job market: hiring by role and country, salaries, skills demand and remote work. Counted every day by [CodeMind](https://jobs.codemind.site/?utm_source=github-market-data) from the software jobs it reads on employers' own career sites and job boards. Free to reuse under [CC BY 4.0](LICENSE) with credit to CodeMind.
 
-| Snapshot 2026-12-10 | |
+| Snapshot 2026-12-11 | |
 |:--|--:|
-| Open software jobs | **117,329** |
-| New in the last 7 days | **13,641** |
+| Open software jobs | **117,728** |
+| New in the last 7 days | **13,423** |
 | Remote | **21.5%** |
 | Jobs stating a salary | **39.7%** |
 | Median stated salary (yearly, USD) | **$140,000** |
 
-## Highlights: 2026-11-11 to 2026-12-10 against the 30 days before
+## Highlights: 2026-11-12 to 2026-12-11 against the 30 days before
 
-- **Growing roles:** Full Stack (+2.5 points of new postings, 13.3%), Backend (+2.4 points of new postings, 20.1%), ML / AI (+1.7 points of new postings, 9.4%).
-- **Shrinking roles:** Software Engineer (-6.4 points), Embedded (-1.5 points).
-- **Rising skills:** Api Security (0.7% → 1% of jobs), Secure Coding (1.6% → 2.3% of jobs), Postman (1.2% → 1.6% of jobs), CSS (5.1% → 7.1% of jobs), HTML (5.1% → 6.9% of jobs).
+- **Growing roles:** Full Stack (+2.6 points of new postings, 13.4%), Backend (+2.4 points of new postings, 20.1%), ML / AI (+1.6 points of new postings, 9.5%).
+- **Shrinking roles:** Software Engineer (-6.8 points), Embedded (-1.4 points).
+- **Rising skills:** Secure Coding (1.6% → 2.3% of jobs), CSS (5.2% → 7.2% of jobs), Api Security (0.7% → 1% of jobs), HTML (5.1% → 7% of jobs), Postman (1.2% → 1.6% of jobs).
 - **Remote work:** 20.6% of new postings in the last 30 days, 22.5% in the 30 before.
 
 Read more in the [December 2026 report](reports/2026/2026-12.md).
@@ -29,7 +29,7 @@ Read more in the [December 2026 report](reports/2026/2026-12.md).
 | [data/salary-by-role.csv](data/salary-by-role.csv) | Yearly salary percentiles (25th, median, 75th, US dollars) by role and level, where at least 30 postings state one. | 91 |
 | [data/hiring-by-country.csv](data/hiring-by-country.csv) | Open jobs by country, with the median stated salary where at least 30 postings state one. | 15 |
 | [data/skills-demand.csv](data/skills-demand.csv) | The 50 skills jobs ask for most, and the skills rising and falling fastest. | 79 |
-| [data/remote-work-trends.csv](data/remote-work-trends.csv) | Remote, hybrid and on-site shares of open jobs, one row a day. | 14 |
+| [data/remote-work-trends.csv](data/remote-work-trends.csv) | Remote, hybrid and on-site shares of open jobs, one row a day. | 15 |
 
 Every file is rewritten daily from the latest snapshot; `snapshot_date` says which. How each number is counted, and its limits: [METHODOLOGY.md](METHODOLOGY.md).
 
@@ -43,7 +43,7 @@ Every file is rewritten daily from the latest snapshot; `snapshot_date` says whi
 
 ## How to cite
 
-CodeMind (2026). *Software Engineering Market Data*, snapshot 2026-12-10. https://github.com/codemind-hq/software-engineering-market-data. Licensed under CC BY 4.0.
+CodeMind (2026). *Software Engineering Market Data*, snapshot 2026-12-11. https://github.com/codemind-hq/software-engineering-market-data. Licensed under CC BY 4.0.
 
 ## License
 

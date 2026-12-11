@@ -5,7 +5,7 @@ These numbers come from the daily Career Insights snapshot that [CodeMind](https
 ## What is counted
 
 - **Jobs:** every software job the site lists that is open on the snapshot day, read from employers' own career sites and applicant tracking systems and from job boards. A posting found on several sites is counted once.
-- **Trends:** postings dated in the last 30 days (2026-11-11 to 2026-12-10) against the 30 days before (2026-10-12 to 2026-11-10), closed jobs from those windows included, so a share change is not an artefact of jobs closing.
+- **Trends:** postings dated in the last 30 days (2026-11-12 to 2026-12-11) against the 30 days before (2026-10-13 to 2026-11-11), closed jobs from those windows included, so a share change is not an artefact of jobs closing.
 - **Roles and levels:** read from each job's title and description into the site's fields (Backend, Frontend, Data, ML / AI and so on) and levels.
 - **Countries:** the countries a job is located in or, for a remote job, open to.
 - **Skills:** the skills each description asks for, matched against CodeMind's skills dictionary. Shares are of the jobs whose description names any skill.
