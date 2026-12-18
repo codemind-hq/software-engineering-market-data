@@ -4,20 +4,20 @@
 
 Aggregated statistics on the software engineering job market: hiring by role and country, salaries, skills demand and remote work. Counted every day by [CodeMind](https://jobs.codemind.site/?utm_source=github-market-data) from the software jobs it reads on employers' own career sites and job boards. Free to reuse under [CC BY 4.0](LICENSE) with credit to CodeMind.
 
-| Snapshot 2026-12-17 | |
+| Snapshot 2026-12-18 | |
 |:--|--:|
-| Open software jobs | **114,175** |
-| New in the last 7 days | **13,351** |
-| Remote | **20.4%** |
+| Open software jobs | **114,723** |
+| New in the last 7 days | **13,808** |
+| Remote | **20.3%** |
 | Jobs stating a salary | **39.2%** |
-| Median stated salary (yearly, USD) | **$140,100** |
+| Median stated salary (yearly, USD) | **$140,200** |
 
-## Highlights: 2026-11-18 to 2026-12-17 against the 30 days before
+## Highlights: 2026-11-19 to 2026-12-18 against the 30 days before
 
-- **Growing roles:** Full Stack (+2.9 points of new postings, 13.8%), Backend (+2.3 points of new postings, 19.5%), ML / AI (+2.2 points of new postings, 9.9%).
-- **Shrinking roles:** Software Engineer (-9.7 points), QA / Test (-1.1 points).
-- **Rising skills:** Secure Coding (1.4% → 2.2% of jobs), Api Security (0.7% → 1.1% of jobs), MVC (1.1% → 1.6% of jobs), JWT (1% → 1.4% of jobs), SDLC (2.9% → 3.9% of jobs).
-- **Remote work:** 19.3% of new postings in the last 30 days, 22.8% in the 30 before.
+- **Growing roles:** Full Stack (+3 points of new postings, 13.9%), DevOps / SRE (+2.2 points of new postings, 14.1%), ML / AI (+2.2 points of new postings, 10%).
+- **Shrinking roles:** Software Engineer (-9.6 points), QA / Test (-1.1 points).
+- **Rising skills:** Api Security (0.7% → 1.1% of jobs), Secure Coding (1.5% → 2.2% of jobs), jQuery (0.7% → 1% of jobs), MVC (1.1% → 1.6% of jobs), JWT (1% → 1.4% of jobs).
+- **Remote work:** 19% of new postings in the last 30 days, 22.7% in the 30 before.
 
 Read more in the [December 2026 report](reports/2026/2026-12.md).
 
@@ -28,8 +28,8 @@ Read more in the [December 2026 report](reports/2026/2026-12.md).
 | [data/hiring-by-role.csv](data/hiring-by-role.csv) | Open jobs by role, and each role's share of new postings in the last 30 days against the 30 before. | 11 |
 | [data/salary-by-role.csv](data/salary-by-role.csv) | Yearly salary percentiles (25th, median, 75th, US dollars) by role and level, where at least 30 postings state one. | 92 |
 | [data/hiring-by-country.csv](data/hiring-by-country.csv) | Open jobs by country, with the median stated salary where at least 30 postings state one. | 15 |
-| [data/skills-demand.csv](data/skills-demand.csv) | The 50 skills jobs ask for most, and the skills rising and falling fastest. | 79 |
-| [data/remote-work-trends.csv](data/remote-work-trends.csv) | Remote, hybrid and on-site shares of open jobs, one row a day. | 21 |
+| [data/skills-demand.csv](data/skills-demand.csv) | The 50 skills jobs ask for most, and the skills rising and falling fastest. | 80 |
+| [data/remote-work-trends.csv](data/remote-work-trends.csv) | Remote, hybrid and on-site shares of open jobs, one row a day. | 22 |
 
 Every file is rewritten daily from the latest snapshot; `snapshot_date` says which. How each number is counted, and its limits: [METHODOLOGY.md](METHODOLOGY.md).
 
@@ -43,7 +43,7 @@ Every file is rewritten daily from the latest snapshot; `snapshot_date` says whi
 
 ## How to cite
 
-CodeMind (2026). *Software Engineering Market Data*, snapshot 2026-12-17. https://github.com/codemind-hq/software-engineering-market-data. Licensed under CC BY 4.0.
+CodeMind (2026). *Software Engineering Market Data*, snapshot 2026-12-18. https://github.com/codemind-hq/software-engineering-market-data. Licensed under CC BY 4.0.
 
 ## License
 
